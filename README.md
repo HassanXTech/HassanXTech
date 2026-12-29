@@ -11,6 +11,12 @@
 
 ## Hi, I’m Hassan
 
-I’m a design engineer based in Pakistan, crafting interfaces where every pixel is intentional.
+I'm Hassan Shafique, 18, founder of **[Axilon](https://axilon.app/)**, a software and digital products agency focused on building web applications, developer tools and digital experiences. I work across design and development, bringing ideas to life through clean interfaces and practical engineering. I'm particularly interested in open source, reverse engineering and exploring how things work under the hood.
 
-Outside of coding, you’ll find me watching anime, experimenting with design ideas, exploring new tech trends, or geeking out over how things work.
+Most of my time goes into coding, design, and exploring how things work behind the scenes. I'm also into open source, anime, and pretty much anything related to technology.
+
+Always curious, always building something.
+
+## Work with me
+
+Have a project in mind? Get in touch through **[Axilon.app](https:axilon.apppl)**.
