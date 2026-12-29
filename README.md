@@ -19,4 +19,4 @@ Always curious, always building something.
 
 ## Work with me
 
-Have a project in mind? Get in touch through **[Axilon.app](https:axilon.apppl)**.
+Have a project in mind? Get in touch through **[Axilon.app](https:axilon.app)**.
